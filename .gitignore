@@ -2,3 +2,8 @@
 1_LamaH-CE_daily_hourly.*.tar.gz.part
 2_LamaH-CE_daily.tar.gz
 2_LamaH-CE_daily.*.tar.gz.part
+
+.python-env
+shell.nix
+/.idea/
+/.sync-exclude.lst
