@@ -1,3 +1,8 @@
+/2_LamaH-CE_daily/
+/.sync-exclude.lst
+/.idea/
+/results/stats/
+
 1_LamaH-CE_daily_hourly.tar.gz
 1_LamaH-CE_daily_hourly.*.tar.gz.part
 2_LamaH-CE_daily.tar.gz
