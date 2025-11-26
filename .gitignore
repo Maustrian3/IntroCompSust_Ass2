@@ -4,3 +4,8 @@
 /.idea/
 /2_LamaH-CE_daily.tar.gz
 /1_LamaH-CE_daily_hourly.tar.gz
+/data/
+/results/stats/
+/data
+.python-env
+
