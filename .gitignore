@@ -7,3 +7,7 @@
 shell.nix
 /.idea/
 /.sync-exclude.lst
+/results
+data
+2_LamaH-CE_daily
+2_LamaH-CE_hourly
