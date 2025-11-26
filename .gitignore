@@ -1,11 +1,18 @@
 /2_LamaH-CE_daily/
-/.python-env/
 /.sync-exclude.lst
 /.idea/
-/2_LamaH-CE_daily.tar.gz
-/1_LamaH-CE_daily_hourly.tar.gz
-/data/
 /results/stats/
-/data
-.python-env
 
+1_LamaH-CE_daily_hourly.tar.gz
+1_LamaH-CE_daily_hourly.*.tar.gz.part
+2_LamaH-CE_daily.tar.gz
+2_LamaH-CE_daily.*.tar.gz.part
+
+.python-env
+shell.nix
+/.idea/
+/.sync-exclude.lst
+/results
+data
+2_LamaH-CE_daily
+2_LamaH-CE_hourly
