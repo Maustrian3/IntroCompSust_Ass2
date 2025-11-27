@@ -81,3 +81,29 @@ def scatter_plots(
             plt.close()
         else:
             plt.show()
+
+
+
+def plot_prec_timeseries(gauges, gauge_ids, time_col="time", prec_col="prec"):
+    """
+    Line plot: precipitation over time for multiple sensors.
+    """
+    plt.figure(figsize=(14, 6))
+
+    for gid in gauge_ids:
+        df = gauges[gid]
+
+        # X axis → time
+        x = df[time_col] if time_col in df.columns else df.index
+
+        # Y axis → precipitation
+        y = df[prec_col]
+
+        plt.plot(x, y, label=gid, linewidth=1.2)
+
+    plt.title(f"Precipitation over time ({len(gauge_ids)} sensors)")
+    plt.xlabel("Time")
+    plt.ylabel("Precipitation")
+    plt.legend(ncol=3, fontsize="small")
+    plt.tight_layout()
+    plt.show()
