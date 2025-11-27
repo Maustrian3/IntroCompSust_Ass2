@@ -16,10 +16,10 @@ gauges = load_random_gauges(DATA_DIR, n_samples=100, seed=42)
 preprocessor = Preprocessor(
     target_col='prec',
     temporal_split=True,
-    lag_days=[],
-    # lag_days=[1, 3, 7],
-    rolling_windows=[]
-    # rolling_windows=[3, 7]
+    # lag_days=[],
+    lag_days=[1, 3, 7],
+    # rolling_windows=[]
+    rolling_windows=[3, 7]
 )
 
 train_data, val_data, test_data = preprocessor.preprocess(gauges)
@@ -49,9 +49,9 @@ for name, model in models.items():
     val_pred = model.predict(X_val)
     test_pred = model.predict(X_test)
 
-    train_rmse = mean_squared_error(y_train, train_pred)
-    val_rmse = mean_squared_error(y_val, val_pred)
-    test_rmse = mean_squared_error(y_test, test_pred)
+    train_rmse = np.sqrt(mean_squared_error(y_train, train_pred))
+    val_rmse = np.sqrt(mean_squared_error(y_val, val_pred))
+    test_rmse = np.sqrt(mean_squared_error(y_test, test_pred))
     test_r2 = r2_score(y_test, test_pred)
 
     print(f"{name:8} - Train: {train_rmse:.2f}, Val: {val_rmse:.2f}, Test: {test_rmse:.2f} mm, R²: {test_r2:.3f}")

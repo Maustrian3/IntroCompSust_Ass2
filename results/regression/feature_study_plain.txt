@@ -1,5 +1,4 @@
 # No rolling features or lag features were added during preprocessing during this run
-
 Consolidated data shape: (1424400, 27)
 After feature engineering: (1424400, 33)
 Train: 1029129, Val: 181611, Test: 213660
@@ -7,7 +6,7 @@ Number of features: 24
 Training samples: 1029129
 Features: 24
 
-Linear   - Train: 0.54, Val: 0.58, Test: 0.54 mm, R²: 0.467
+Linear   - Train: 0.74, Val: 0.76, Test: 0.73 mm, R²: 0.467
 
 Top 10 features for Linear (by |coef|):
                 feature      coef  abs_coef
@@ -24,7 +23,7 @@ surf_net_solar_rad_mean -1.149625  1.149625
 
 ------------------------------------------------------------
 
-Ridge    - Train: 0.54, Val: 0.58, Test: 0.54 mm, R²: 0.467
+Ridge    - Train: 0.74, Val: 0.76, Test: 0.73 mm, R²: 0.467
 
 Top 10 features for Ridge (by |coef|):
                 feature      coef  abs_coef
@@ -41,7 +40,7 @@ surf_net_solar_rad_mean -1.149624  1.149624
 
 ------------------------------------------------------------
 
-Lasso    - Train: 0.67, Val: 0.73, Test: 0.67 mm, R²: 0.334
+Lasso    - Train: 0.82, Val: 0.85, Test: 0.82 mm, R²: 0.334
 
 Top 10 features for Lasso (by |coef|):
                 feature      coef  abs_coef
