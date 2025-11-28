@@ -11,87 +11,53 @@ Number of features: 45
 Training samples: 1029129
 Features: 45
 
-Linear   - Train: 0.52, Val: 0.54, Test: 0.52 mm, R²: 0.735
+Linear   - Train: 2.97, Val: 3.08, Test: 2.95 mm
 
 Top 10 features for Linear (by |coef|):
-             feature      coef  abs_coef
-    surf_press_roll3  7.193619  7.193619
-     surf_press_lag1 -3.380316  3.380316
-          surf_press -3.356343  3.356343
-     surf_press_lag3 -1.509579  1.509579
-        2m_temp_mean -1.503481  1.503481
-    surf_press_roll7  1.160261  1.160261
-          prec_roll3  0.920120  0.920120
-  2m_temp_mean_roll3  0.888270  0.888270
-2m_dp_temp_mean_lag1 -0.887922  0.887922
-   2m_temp_mean_lag1  0.866089  0.866089
+             feature       coef  abs_coef
+    surf_press_roll3  40.930884 40.930884
+     surf_press_lag1 -19.233621 19.233621
+          surf_press -19.097217 19.097217
+     surf_press_lag3  -8.589337  8.589337
+        2m_temp_mean  -8.554636  8.554636
+    surf_press_roll7   6.601752  6.601752
+          prec_roll3   5.235381  5.235381
+  2m_temp_mean_roll3   5.054155  5.054155
+2m_dp_temp_mean_lag1  -5.052175  5.052175
+   2m_temp_mean_lag1   4.927949  4.927949
 
 ------------------------------------------------------------
 
-Ridge    - Train: 0.52, Val: 0.54, Test: 0.52 mm, R²: 0.735
+Ridge    - Train: 2.97, Val: 3.08, Test: 2.95 mm
 
 Top 10 features for Ridge (by |coef|):
-             feature      coef  abs_coef
-    surf_press_roll3  7.125278  7.125278
-     surf_press_lag1 -3.339435  3.339435
-          surf_press -3.338068  3.338068
-        2m_temp_mean -1.501799  1.501799
-     surf_press_lag3 -1.495672  1.495672
-    surf_press_roll7  1.154911  1.154911
-          prec_roll3  0.919711  0.919711
-2m_dp_temp_mean_lag1 -0.888376  0.888376
-  2m_temp_mean_roll3  0.882331  0.882331
-   2m_temp_mean_lag1  0.870422  0.870422
+             feature       coef  abs_coef
+    surf_press_roll3  40.542035 40.542035
+     surf_press_lag1 -19.001008 19.001008
+          surf_press -18.993235 18.993235
+        2m_temp_mean  -8.545065  8.545065
+     surf_press_lag3  -8.510203  8.510203
+    surf_press_roll7   6.571315  6.571315
+          prec_roll3   5.233052  5.233052
+2m_dp_temp_mean_lag1  -5.054762  5.054762
+  2m_temp_mean_roll3   5.020367  5.020367
+   2m_temp_mean_lag1   4.952601  4.952601
 
 ------------------------------------------------------------
 
-Lasso    - Train: 0.68, Val: 0.72, Test: 0.69 mm, R²: 0.527
+Lasso    - Train: 3.31, Val: 3.47, Test: 3.33 mm
 
 Top 10 features for Lasso (by |coef|):
                 feature      coef  abs_coef
-             prec_roll3  0.491434  0.491434
-surf_net_therm_rad_mean -0.206989  0.206989
-         2m_dp_temp_max  0.027563  0.027563
- surf_net_therm_rad_max -0.023886  0.023886
-          total_et_lag1  0.016095  0.016095
-              prec_lag1 -0.003828  0.003828
-         2m_dp_temp_min  0.000000  0.000000
-             10m_wind_v -0.000000  0.000000
-             10m_wind_u  0.000000  0.000000
-            2m_temp_max  0.000000  0.000000
-
-------------------------------------------------------------
-
-
-Process finished with exit code 0
-Top 10 features for Ridge (by |coef|):
-             feature      coef  abs_coef
-    surf_press_roll3  7.125278  7.125278
-     surf_press_lag1 -3.339435  3.339435
-          surf_press -3.338068  3.338068
-        2m_temp_mean -1.501799  1.501799
-     surf_press_lag3 -1.495672  1.495672
-    surf_press_roll7  1.154911  1.154911
-          prec_roll3  0.919711  0.919711
-2m_dp_temp_mean_lag1 -0.888376  0.888376
-  2m_temp_mean_roll3  0.882331  0.882331
-   2m_temp_mean_lag1  0.870422  0.870422
-
-------------------------------------------------------------
-
-Lasso    - Train: 0.47, Val: 0.52, Test: 0.48 mm, R²: 0.527
-
-Top 10 features for Lasso (by |coef|):
-                feature      coef  abs_coef
-             prec_roll3  0.491434  0.491434
-surf_net_therm_rad_mean -0.206989  0.206989
-         2m_dp_temp_max  0.027563  0.027563
- surf_net_therm_rad_max -0.023886  0.023886
-          total_et_lag1  0.016095  0.016095
-              prec_lag1 -0.003828  0.003828
-         2m_dp_temp_min  0.000000  0.000000
-             10m_wind_v -0.000000  0.000000
-             10m_wind_u  0.000000  0.000000
-            2m_temp_max  0.000000  0.000000
+             prec_roll3  4.823302  4.823302
+              prec_lag1 -2.125267  2.125267
+surf_net_therm_rad_mean -1.387118  1.387118
+      2m_temp_mean_lag1  1.129248  1.129248
+surf_net_solar_rad_mean -0.699261  0.699261
+          total_et_lag1  0.521985  0.521985
+              prec_lag3 -0.412083  0.412083
+                doy_sin  0.298126  0.298126
+             surf_press -0.273512  0.273512
+   2m_dp_temp_mean_lag3 -0.262163  0.262163
 
 ------------------------------------------------------------

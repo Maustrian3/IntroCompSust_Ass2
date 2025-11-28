@@ -6,54 +6,54 @@ Number of features: 24
 Training samples: 1029129
 Features: 24
 
-Linear   - Train: 0.74, Val: 0.76, Test: 0.73 mm, R²: 0.467
+Linear   - Train: 4.20, Val: 4.33, Test: 4.18 mm
 
 Top 10 features for Linear (by |coef|):
                 feature      coef  abs_coef
-surf_net_solar_rad_mean -1.149625  1.149625
-           2m_temp_mean -1.000824  1.000824
-        2m_dp_temp_mean  0.815753  0.815753
-               total_et  0.575926  0.575926
-                doy_cos -0.558200  0.558200
-         2m_dp_temp_max  0.526147  0.526147
-         2m_dp_temp_min -0.425505  0.425505
-             surf_press -0.292908  0.292908
- surf_net_solar_rad_max  0.271868  0.271868
-            2m_temp_min  0.244426  0.244426
+surf_net_solar_rad_mean -6.541240  6.541240
+           2m_temp_mean -5.694576  5.694576
+        2m_dp_temp_mean  4.641544  4.641544
+               total_et  3.276953  3.276953
+                doy_cos -3.176098  3.176098
+         2m_dp_temp_max  2.993720  2.993720
+         2m_dp_temp_min -2.421076  2.421076
+             surf_press -1.666613  1.666613
+ surf_net_solar_rad_max  1.546900  1.546900
+            2m_temp_min  1.390754  1.390754
 
 ------------------------------------------------------------
 
-Ridge    - Train: 0.74, Val: 0.76, Test: 0.73 mm, R²: 0.467
+Ridge    - Train: 4.20, Val: 4.33, Test: 4.18 mm
 
 Top 10 features for Ridge (by |coef|):
                 feature      coef  abs_coef
-surf_net_solar_rad_mean -1.149624  1.149624
-           2m_temp_mean -1.000368  1.000368
-        2m_dp_temp_mean  0.815323  0.815323
-               total_et  0.575905  0.575905
-                doy_cos -0.558166  0.558166
-         2m_dp_temp_max  0.526291  0.526291
-         2m_dp_temp_min -0.425259  0.425259
-             surf_press -0.292904  0.292904
- surf_net_solar_rad_max  0.271867  0.271867
-            2m_temp_min  0.244208  0.244208
+surf_net_solar_rad_mean -6.541230  6.541230
+           2m_temp_mean -5.691983  5.691983
+        2m_dp_temp_mean  4.639098  4.639098
+               total_et  3.276836  3.276836
+                doy_cos -3.175900  3.175900
+         2m_dp_temp_max  2.994535  2.994535
+         2m_dp_temp_min -2.419679  2.419679
+             surf_press -1.666590  1.666590
+ surf_net_solar_rad_max  1.546893  1.546893
+            2m_temp_min  1.389517  1.389517
 
 ------------------------------------------------------------
 
-Lasso    - Train: 0.82, Val: 0.85, Test: 0.82 mm, R²: 0.334
+Lasso    - Train: 4.36, Val: 4.51, Test: 4.35 mm
 
 Top 10 features for Lasso (by |coef|):
                 feature      coef  abs_coef
-surf_net_therm_rad_mean -0.450369  0.450369
-                doy_cos -0.177762  0.177762
-             10m_wind_u  0.014880  0.014880
- surf_net_therm_rad_max -0.004995  0.004995
-         2m_dp_temp_max  0.000000  0.000000
-            2m_temp_max  0.000000  0.000000
-            2m_temp_min  0.000000  0.000000
-           2m_temp_mean  0.000000  0.000000
-             10m_wind_v -0.000000  0.000000
-         2m_dp_temp_min  0.000000  0.000000
+surf_net_solar_rad_mean -3.043078  3.043078
+surf_net_therm_rad_mean -1.900893  1.900893
+                doy_cos -1.489005  1.489005
+               total_et  1.445251  1.445251
+             surf_press -0.776222  0.776222
+         2m_dp_temp_max  0.636530  0.636530
+              month_cos -0.624928  0.624928
+                doy_sin  0.382227  0.382227
+             10m_wind_u  0.302881  0.302881
+                    swe -0.219348  0.219348
 
 ------------------------------------------------------------
 
