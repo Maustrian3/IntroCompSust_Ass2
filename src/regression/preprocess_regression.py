@@ -193,7 +193,7 @@ class Preprocessor:
     def transform_data(
             self,
             df: pd.DataFrame,
-            scale_target: bool = True
+            scale_target: bool = False
     ) -> Tuple[np.ndarray, np.ndarray]:
         """Transform data using fitted scalers."""
         X = self.feature_scaler.transform(df[self.feature_cols])

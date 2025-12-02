@@ -49,18 +49,16 @@ for name, model in models.items():
     val_pred = model.predict(X_val)
     test_pred = model.predict(X_test)
 
-    train_rmse = mean_squared_error(y_train, train_pred)
-    val_rmse = mean_squared_error(y_val, val_pred)
-    test_rmse = mean_squared_error(y_test, test_pred)
-    test_r2 = r2_score(y_test, test_pred)
+    train_rmse = np.sqrt(mean_squared_error(y_train, train_pred))
+    val_rmse = np.sqrt(mean_squared_error(y_val, val_pred))
+    test_rmse = np.sqrt(mean_squared_error(y_test, test_pred))
 
-    print(f"{name:8} - Train: {train_rmse:.2f}, Val: {val_rmse:.2f}, Test: {test_rmse:.2f} mm, R²: {test_r2:.3f}")
+    print(f"{name:8} - Train: {train_rmse:.2f}, Val: {val_rmse:.2f}, Test: {test_rmse:.2f} mm")
 
     results[name] = {
         "train_rmse": train_rmse,
         "val_rmse": val_rmse,
         "test_rmse": test_rmse,
-        "test_r2": test_r2,
     }
 
     # --------- Coefficient-based feature importance ---------
